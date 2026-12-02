@@ -16,7 +16,7 @@ st.set_page_config(
 
 st.title("📊 KrishiMetric India")
 st.markdown("#### A Multi-Source Data Analytics System for Fertilizer Intensity, Crop Productivity & Public Health Risk Across Indian States")
-st.markdown("**Created by Om Singh chhari and Mayank Dwivedi**")
+st.markdown("**Created by Mayank Dwivedi And Om Singh**")
 
 # --------------------------------
 # EMBEDDED NPK DENSITY DATASET (kg/km²)
