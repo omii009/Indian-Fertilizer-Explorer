@@ -16,7 +16,7 @@ st.set_page_config(
 
 st.title("📊 KrishiMetric India")
 st.markdown("#### A Multi-Source Data Analytics System for Fertilizer Intensity, Crop Productivity & Public Health Risk Across Indian States")
-st.markdown("**Created by Mayank Dwivedi And Om Singh**")
+st.markdown("**Created by Om Singh chhari and Mayank Dwivedi**")
 
 # --------------------------------
 # EMBEDDED NPK DENSITY DATASET (kg/km²)
@@ -56,23 +56,23 @@ Arunachal Pradesh,83743,0.61,0.07,0.11,7.284190917449816,0.8358907610188314,1.31
 # (MoA&FW, Glance 2025 T5A, ICAR-NIAP ADR 2024, ICMR-NCRP, RGI, NFHS-5, CGWB)
 # ---------------------------------------------------------------------
 EXPO_UNIFIED_ROWS = [
-    ["Punjab", "North", 375.63, 91.49, 252.3, 4470, 4761, 5130, 7851, 0.617, 40435, 41337, 42288, 30926000, 12.9, 22.8, 34.0, "CRITICAL: Highest Urea (375.6 kg/ha), plateauing yield, 2.23x NIAP pesticide, Malwa Cancer Belt; lowest male tobacco (12.9%)"],
-    ["Haryana", "North", 323.96, 88.55, 225.0, 3846, 4036, 4066, 6605, 0.621, 30851, 31679, 32513, 30573000, 29.1, 16.1, 31.0, "CRITICAL: 2.24x NIAP pesticide + 412.5 kg/ha Urea+DAP; 31% CGWB nitrate exceedance; faster cancer growth (+5.4%)"],
-    ["Uttar Pradesh", "North", 253.54, 75.95, 197.4, 2817, 2986, 11824, 26859, None, 210958, 215931, 221000, 238078000, 44.1, 15.1, 28.0, "HIGH VOLUME: #1 total pesticide (11,824 MT) & Urea (74.7 LMT), moderate kg/ha (0.44), high male tobacco (44.1%)"],
-    ["Telangana", "South", 206.56, 40.72, 208.5, 3401, 3655, 4920, 5774, None, 49983, 51145, 52334, 38320000, None, None, None, "HIGH INTENSITY: Computed 0.85 kg/ha pesticide + 208.5 NPK; 5.9% fruit/veg MRL exceedance (highest in LS reply)"],
-    ["Andhra Pradesh", "South", 197.45, 57.72, 214.2, 3301, 3157, 2200, 7297, None, 73536, 75086, 76708, 53400000, None, None, 24.0, "MODERATE-HIGH: High NPK (214.2) & coastal agrochemical runoff; Uddanam CKDu hotspot; 143.6 cancer/100k"],
+    ["Punjab", "North", 375.63, 91.49, 252.3, 4470, 4761, 5130, 7851, 0.617, 40435, 41337, 42288, 30926000, 12.9, 22.8, 34.0, "VERY HIGH INTENSITY: Highest Urea (375.6 kg/ha), plateauing yield, 2.23x NIAP pesticide; Malwa region reports higher cancer rates (association, not proven cause); lowest male tobacco (12.9%)"],
+    ["Haryana", "North", 323.96, 88.55, 225.0, 3846, 4036, 4066, 6605, 0.621, 30851, 31679, 32513, 30573000, 29.1, 16.1, 31.0, "VERY HIGH INTENSITY: 2.24x NIAP pesticide + 412.5 kg/ha Urea+DAP; 31% CGWB nitrate exceedance; faster cancer growth (+5.4%)"],
+    ["Uttar Pradesh", "North", 253.54, 75.95, 197.4, 2817, 2986, 11824, 26859, None, 210958, 215931, 221000, 238078000, 44.1, 15.1, 9.37, "HIGH VOLUME: #1 total pesticide (11,824 MT) & Urea (74.7 LMT), moderate kg/ha (0.44), high male tobacco (44.1%)"],
+    ["Telangana", "South", 206.56, 40.72, 208.5, 3401, 3655, 4920, 5774, None, 49983, 51145, 52334, 38272000, None, None, None, "HIGH INTENSITY: Computed 0.85 kg/ha pesticide + 208.5 NPK; 5.9% fruit/veg MRL exceedance (highest in LS reply)"],
+    ["Andhra Pradesh", "South", 197.45, 57.72, 214.2, 3301, 3157, 2200, 7297, None, 73536, 75086, 76708, 53340000, None, None, 24.0, "MODERATE-HIGH: High NPK (214.2) & coastal agrochemical runoff; Uddanam CKDu hotspot; 143.8 cancer/100k"],
     ["Maharashtra", "West", 89.83, 26.14, 135.2, 1479, 1574, 6814, 22194, None, 121717, 124584, 127512, 127360000, 38.9, 13.9, None, "MODERATE: High gross MT (2020-21 ~13k, 2022-23 6,814 MT), low-moderate kg/ha (0.31), rainfed yield volatility"],
     ["West Bengal", "East", 147.41, 39.58, 189.1, 3093, 2999, 3321, 9960, None, 113581, 116230, 118910, 99563000, None, None, None, "MODERATE + BIO LEADER: 3-crop density, ~0.33 kg/ha chem pesticide, #1/#2 bio-pesticide adopter (1,039 MT in 2022-23)"],
     ["Tamil Nadu", "South", 132.38, 36.37, 160.0, 3162, None, 1952, 5672, None, 93536, 95944, 98386, 77089000, None, None, 37.0, "MODERATE-HIGH: 0.34 kg/ha pesticide, 37% CGWB nitrate exceedance; urban/registry detection raises cancer rate (127.6/100k)"],
-    ["Gujarat", "West", 174.07, 42.91, 146.0, 2309, 2278, 1747, 12233, None, 73382, 75290, 77205, 72650000, None, None, None, "LOW-MODERATE: Cotton/cash crop belt; 0.14 kg/ha pesticide; 106.3 cancer/100k"],
-    ["Bihar", "East", 216.24, 55.69, 212.0, 2931, 3104, 1020, 7406, None, 109274, 112180, 115123, 128592000, 48.8, 15.4, 25.0, "LOW PESTICIDE / HIGH TOBACCO: 0.14 kg/ha pesticide, 212 NPK (+160% yield surge), 48.8% male tobacco + arsenic risk"],
-    ["Karnataka", "South", 115.96, 39.56, 142.0, None, 1749, 1669, 13551, None, 90349, 92560, 94832, 68260000, None, None, 48.0, "WATER NITRATE ALERT: Low pesticide (0.12 kg/ha) but 48% CGWB wells >45 mg/L nitrate; 138.9 cancer/100k"],
-    ["Odisha", "East", None, None, None, None, None, 1348, 4527, None, 52960, 54136, 55335, 46660000, None, None, None, "MODERATE: Computed 0.30 kg/ha pesticide; 118.6 cancer/100k; coastal cyclone yield shocks"],
-    ["Rajasthan", "West", 89.44, 30.10, 73.8, 1584, 1672, 1865, 25313, None, 74690, 76620, 78604, 81897000, None, None, 49.0, "LOW INTENSITY / HIGH NITRATE: Vast cropped area -> 0.07 kg/ha pesticide, 73.8 NPK; 49% CGWB nitrate exceedance (arid soil)"],
+    ["Gujarat", "West", 174.07, 42.91, 146.0, 2309, 2278, 1747, 12233, None, 73382, 75290, 77205, 72367000, None, None, None, "LOW-MODERATE: Cotton/cash crop belt; 0.14 kg/ha pesticide; 106.7 cancer/100k"],
+    ["Bihar", "East", 216.24, 55.69, 212.0, 2931, 3104, 1020, 7406, None, 109274, 112180, 115123, 128592000, 48.8, 15.4, 2.35, "LOW PESTICIDE / HIGH TOBACCO: 0.14 kg/ha pesticide, 212 NPK (+160% yield surge), 48.8% male tobacco + arsenic risk"],
+    ["Karnataka", "South", 115.96, 39.56, 142.0, None, 1749, 1669, 13551, None, 90349, 92560, 94832, 68115000, None, None, 48.0, "WATER NITRATE ALERT: Low pesticide (0.12 kg/ha) but 48% CGWB wells >45 mg/L nitrate; 139.2 cancer/100k"],
+    ["Odisha", "East", None, None, None, None, None, 1348, 4527, None, 52960, 54136, 55335, 44420000, None, None, None, "MODERATE: Computed 0.30 kg/ha pesticide; 124.6 cancer/100k; coastal cyclone yield shocks"],
+    ["Rajasthan", "West", 89.44, 30.10, 73.8, 1584, 1672, 1865, 25313, None, 74725, 76655, 78604, 81897000, None, None, 49.0, "LOW INTENSITY / HIGH NITRATE: Vast cropped area -> 0.07 kg/ha pesticide, 73.8 NPK; 49% CGWB nitrate exceedance (arid soil)"],
     ["Madhya Pradesh", "West", 114.15, 48.80, 105.0, 2296, 2470, 598, 26115, 0.020, 81901, 84029, 86124, 87610000, None, None, None, "LOW-PESTICIDE BENCHMARK: 0.020 kg/ha (NIAP), strong yield surge (+118%); 98.3 cancer/100k"],
-    ["Kerala", "South", 22.06, 3.65, 41.5, 3090, 2906, 504, 2571, None, 59143, 60140, 61175, 35307000, 16.9, 19.9, None, "CONFOUNDER PROOF: Low NPK (41.5) & low pesticide (0.20), yet HIGHEST cancer rate (173.3/100k) due to aging & screening!"],
-    ["Sikkim", "Northeast", 0.00, 0.00, 0.0, None, None, 0, 162, None, 496, 525, 561, 670000, None, None, None, "100% ORGANIC CONTROL: Zero synthetic NPK/pesticides; lowest benchmark cancer rate (83.7/100k)"],
-    ["ALL INDIA", "National", 151.98, 44.80, 141.2, 2494, 2601, 60676, 199608, 0.277, 1461427, None, 1534000, 1404900000, None, None, 20.71, "NATIONAL BASELINE: 0.277 kg/ha pesticide (NIAP), 141.2 NPK, 20.7% wells >45 mg/L nitrate; ~109.2 cancer/100k (est.)"],
+    ["Kerala", "South", 22.06, 3.65, 41.5, 3090, 2906, 504, 2571, None, 59143, 60162, 61175, 35920000, 16.9, 19.9, None, "CONFOUNDER EXAMPLE: Low NPK (41.5) & low pesticide (0.20), yet the HIGHEST cancer rate (170.3/100k); an older population and better cancer detection are plausible explanations (not tested here)"],
+    ["Sikkim", "Northeast", 0.00, 0.00, 0.0, None, None, 0, 162, None, 496, 525, 561, 695000, None, None, None, "ORGANIC STATE (small, hilly): Zero synthetic NPK/pesticides; lowest benchmark cancer rate (80.7/100k) but only 561 estimated cases, so the rate is unstable and not a clean control"],
+    ["ALL INDIA", "National", 151.98, 44.80, 141.2, 2494, 2601, 60676, 199608, 0.277, 1461427, None, 1533055, 1398598000, None, None, 20.71, "NATIONAL BASELINE: 0.277 kg/ha pesticide (NIAP), 141.2 NPK, 20.7% wells >45 mg/L nitrate; ~109.6 cancer/100k (est.)"],
 ]
 
 CHEM_PEST_FULL = [
@@ -220,13 +220,19 @@ STATE_COORDINATES = {
 # --------------------------------
 file_path = r"C:\Users\Om Singh Chhari\Downloads\Fertilizer_Yield_Health_Datasets final.xlsx"
 
-if not os.path.exists(file_path):
-    _here = Path(__file__).resolve().parent
-    for _dir in [_here, _here.parent]:
-        for _name in ["Fertilizer_Yield_Health_Datasets final.xlsx", "Fertilizer_Yield_Health_Datasets.xlsx"]:
-            if (_dir / _name).exists():
-                file_path = str(_dir / _name)
-                break
+# A workbook placed next to this script (or in the folder it was launched from) always wins,
+# so the app also works on another laptop without editing the path above.
+_here = Path(__file__).resolve().parent
+_found = None
+for _dir in [_here, _here.parent, Path.cwd()]:
+    for _name in ["Fertilizer_Yield_Health_Datasets final.xlsx", "Fertilizer_Yield_Health_Datasets.xlsx"]:
+        if (_dir / _name).exists():
+            _found = str(_dir / _name)
+            break
+    if _found:
+        break
+if _found:
+    file_path = _found
 
 
 # --------------------------------
@@ -334,6 +340,30 @@ def build_area_table(t):
     return j
 
 
+def spread_labels(fig, size=10):
+    """Stop state names from sitting on top of each other.
+    Points are sorted left to right and each neighbour gets a different
+    label position (above, below, right, left). Full names still show on hover."""
+    spots = ["top center", "bottom center", "middle right", "middle left"]
+    pts = []
+    for ti, tr in enumerate(fig.data):
+        txt = getattr(tr, "text", None)
+        if txt is None or tr.x is None or getattr(tr, "mode", "") in (None, "lines"):
+            continue
+        for pi, (xv, t) in enumerate(zip(tr.x, txt)):
+            if t:
+                pts.append((float(xv), ti, pi))
+    pts.sort()
+    pos = {}
+    for k, (_, ti, pi) in enumerate(pts):
+        pos.setdefault(ti, {})[pi] = spots[k % len(spots)]
+    for ti, d in pos.items():
+        n = len(fig.data[ti].x)
+        fig.data[ti].textposition = [d.get(i, "top center") for i in range(n)]
+        fig.data[ti].textfont = dict(size=size)
+    return fig
+
+
 def scatter_with_fit(d, x, y, xlabel, ylabel, title, size=None, hline=None, hline_text=""):
     fig = px.scatter(d, x=x, y=y, text="State", size=size, size_max=40, hover_name="State",
                      labels={x: xlabel, y: ylabel}, title=title, color_discrete_sequence=[PALETTE[0]])
@@ -351,6 +381,7 @@ def scatter_with_fit(d, x, y, xlabel, ylabel, title, size=None, hline=None, hlin
     if hline is not None:
         fig.add_hline(y=hline, line_dash="dot", line_color="#e34948", annotation_text=hline_text)
     fig.update_layout(showlegend=False)
+    spread_labels(fig)
     return style_fig(fig), r
 
 
@@ -626,8 +657,8 @@ def page_quality():
         c1, c2, c3, c4 = st.columns(4)
         c1.metric("Punjab Cancer Rate (2024)", "136.7 / 100k", "42,288 cases | 12.9% male tobacco")
         c2.metric("Haryana Cancer Rate (2024)", "106.3 / 100k", "32,513 cases | +5.4% (2022–24)")
-        c3.metric("Kerala (Confounder Proof)", "173.3 / 100k", "Low pesticide (0.20 kg/ha), older pop.")
-        c4.metric("Sikkim (Organic Control)", "83.7 / 100k", "0 synthetic NPK/pesticide")
+        c3.metric("Kerala (Confounder Example)", "170.3 / 100k", "Low pesticide (0.20 kg/ha), older pop.")
+        c4.metric("Sikkim (Small Organic State)", "80.7 / 100k", "0 synthetic NPK/pesticide; only 561 cases")
 
         st.markdown("---")
         st.markdown("### 1. 16-State Normalized Cancer Incidence Rate (2024, per 100,000)")
@@ -639,7 +670,7 @@ def page_quality():
             if s == "Kerala":
                 return "Confounder Control (Aging/Screening)"
             if s == "Sikkim":
-                return "100% Organic Control"
+                return "Organic State (Sikkim)"
             return "Other Benchmark States"
 
         states_16["Role"] = states_16["State"].map(_cancer_role)
@@ -655,7 +686,7 @@ def page_quality():
             color_discrete_map={
                 "Focus High-Input States": "#e34948",
                 "Confounder Control (Aging/Screening)": "#eda100",
-                "100% Organic Control": "#1baf7a",
+                "Organic State (Sikkim)": "#1baf7a",
                 "Other Benchmark States": "#2a78d6",
             },
             labels={"Cancer_Rate_100k": "Estimated Cancer Cases per 100,000 Population (2024)", "State": ""},
@@ -720,7 +751,7 @@ def page_quality():
             )
             show_chart(fig_sc)
             if r_pc is not None:
-                st.info(f"{describe_r(r_pc, len(states_16))} Kerala (173.3/100k, low pesticide) & Telangana (high pesticide, moderate rate) demonstrate why ecological state data shows association/risk only.")
+                st.info(f"{describe_r(r_pc, len(states_16))} Kerala (170.3/100k, low pesticide) & Telangana (high pesticide, moderate rate) demonstrate why ecological state data shows association/risk only.")
 
         with col_c2:
             conf_states = states_16[states_16["State"].isin(["Punjab", "Haryana", "Uttar Pradesh", "Maharashtra", "Bihar", "Kerala"])].copy()
@@ -839,6 +870,7 @@ def page_pesticide():
             )
             fig_quad.update_traces(textposition="top center", marker=dict(line=dict(width=1.5, color="white")))
             fig_quad.add_hline(y=0.277, line_dash="dot", line_color="#e34948", annotation_text="ICAR-NIAP India Avg (0.277 kg/ha)")
+            spread_labels(fig_quad)
             show_chart(style_fig(fig_quad, 500))
 
         with col_b:
@@ -1316,6 +1348,7 @@ def page_india_map():
             textposition="top center",
             marker=dict(line=dict(width=1.5, color="white"))
         )
+        spread_labels(fig, 11)
         fig.update_layout(
             height=650,
             margin=dict(l=10, r=10, t=50, b=10),
@@ -1576,14 +1609,14 @@ def page_hypothesis():
     with tab_score:
         st.subheader("5-Second Hypothesis Scorecard")
         if exclude_outliers_top:
-            st.caption("Active filter: Excluding Kerala (aging/registry outlier) & Sikkim (organic control) from H2 & H4.")
+            st.caption("Active filter: Excluding Kerala (likely ageing/registry effect) & Sikkim (small organic state) from H2 & H4.")
         show_table(ht_build_scorecard(data, exclude_outliers=exclude_outliers_top))
         with st.expander("How to read this page"):
             st.markdown(
                 "- **Scorecard:** Summarizes the statistical verdict across all hypotheses at a glance.\n"
                 "- **p-value:** Below 0.05 means the pattern is unlikely due to chance alone, so H0 is rejected.\n"
                 "- **Pearson r & Spearman rho:** Linear vs. rank correlation from -1 to +1.\n"
-                "- **Confounder Sensitivity Toggle (in H2 & H4 tab):** Excludes Kerala (aging/screening outlier, 173.3/100k) and Sikkim (organic control, 83.7/100k) live.\n"
+                "- **Confounder Sensitivity Toggle (in H2 & H4 tab):** Excludes Kerala (likely ageing/screening effect, 170.3/100k) and Sikkim (small organic state, 80.7/100k) live.\n"
                 "- **Adjusted R² (in H3 tab):** Penalizes R² for small sample sizes (n) and multiple predictors so small-n regressions are not overstated."
             )
 
@@ -1625,7 +1658,7 @@ def page_hypothesis():
 
     with tab_h24:
         exclude_outliers = st.checkbox(
-            "Exclude Confounder Outliers (Kerala aging/registry bias & Sikkim organic control)",
+            "Exclude Confounder Outliers (Kerala ageing/registry effect & Sikkim small organic state)",
             key="ht_exclude_outliers",
         )
         cancer_df = data[~data["State"].isin(["Kerala", "Sikkim"])] if exclude_outliers else data
@@ -1645,7 +1678,7 @@ def page_hypothesis():
             "Cancer rate per 100,000 (2024)",
             f"H4: Chemical Pesticide intensity vs cancer rate{outlier_tag}",
             "state pesticide intensity and cancer rate are unrelated.",
-            caution_note="Toggle the confounder checkbox above to see how Kerala (173.3/100k, 0.20 kg/ha pesticide) and Sikkim shift r, rho, and p while ecological state data remains non-conclusive (p >= 0.05).",
+            caution_note="Toggle the confounder checkbox above to see how Kerala (170.3/100k, 0.20 kg/ha pesticide) and Sikkim shift r, rho, and p while ecological state data remains non-conclusive (p >= 0.05).",
         )
 
     with tab_h5:
@@ -1655,7 +1688,7 @@ def page_hypothesis():
             "Cancer rate per 100,000 (2024)",
             "H5a: NFHS-5 Male Tobacco (%) vs cancer rate",
             "male tobacco prevalence and state cancer rate are unrelated.",
-            caution_note="UP (44.1%) & Bihar (48.8% tobacco) vs Punjab (12.9%) & Kerala (16.9%) highlight demographic/reporting confounders that must be separated before blaming agrochemicals alone.",
+            caution_note="Only 6 states have NFHS-5 tobacco data, and the sign is NEGATIVE (more tobacco, lower cancer rate). This must NOT be read as tobacco being protective: the cancer figures are modelled estimates (not counted cases), crude rather than age-adjusted, and states differ in age structure, screening and registry coverage (UP and Bihar: 44-49% tobacco; Punjab and Kerala: 13-17%). Treat it as a data limitation, not a finding.",
         )
         st.markdown("---")
         ht_pair(
@@ -1707,7 +1740,7 @@ SOURCES = [
     ("Estimated Cancer Incidence (2022–24, 16 benchmark states + India)",
      "ICMR-NCRP via Lok Sabha Unstarred Q.3579 (13 Mar 2026)",
      "Lok Sabha reply 3579", "https://sansad.in/getFile/loksabhaquestions/annex/187/AU3579_bP0AP1.pdf?source=pqals"),
-    ("Groundwater nitrate by state (share of samples above 45 mg/L)",
+    ("Groundwater nitrate by state (share of samples above 45 mg/L). UP and Bihar use the official CGWB figures in the Lok Sabha replies of 13 Feb 2025; other states come from the project workbook",
      "Central Ground Water Board (CGWB), Ministry of Jal Shakti",
      "CGWB Report", "https://cgwb.gov.in"),
     ("Tobacco & alcohol confounders (NFHS-5, 2019–21) & CIBRC bans (2018 / 2023)",
@@ -1742,7 +1775,7 @@ def page_home():
     c2.metric("Punjab / Haryana Pesticide", "0.617 / 0.621 kg/ha", "2.2x India avg (0.277 kg/ha)")
     top = d.loc[d["Total"].idxmax()]
     c3.metric("Heaviest NPK density", top["State"], f"{top['Total']:,.0f} kg/km²", delta_color="off")
-    c4.metric("16-State Cancer Benchmarks", "136.7 vs 83.7 / 100k", "Punjab vs Organic Sikkim (Kerala 173.3)")
+    c4.metric("16-State Cancer Benchmarks", "136.7 vs 80.7 / 100k", "Punjab vs Sikkim (Kerala 170.3); estimated, crude rates")
 
     st.subheader("What can you explore?")
     cards = [
