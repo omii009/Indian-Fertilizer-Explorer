@@ -1193,7 +1193,7 @@ def page_heatmap():
             margin=dict(l=10, r=10, t=110, b=10)
         )
         show_chart(style_fig(fig, max(550, 28 * len(plot_df) + 140)))
-        st.info("💡 **How to read:** Numbers in each tile show actual consumption in **kg/km²**. Colors represent the relative intensity of that nutrient across India (yellow = low, deep red = highest).")
+        st.info(" **How to read:** Numbers in each tile show actual consumption in **kg/km²**. Colors represent the relative intensity of that nutrient across India (yellow = low, deep red = highest).")
 
     with tab2:
         st.subheader("Nutrient High-Exposure Breakdown")
@@ -1762,7 +1762,7 @@ def sources_table():
 
 
 def page_home():
-    st.header("🌾 Agrochemicals, Crop Yield & Public Health in India")
+    st.header("Agrochemicals, Crop Yield & Public Health in India")
     st.write(
         "Reconciled dashboard combining **Fertilizer Use**, **Chemical & Bio-Pesticides**, **Foodgrain Yield**, "
         "**Food MRL & Groundwater Nitrate**, and **ICMR-NCRP Cancer Rates with Confounders**."
