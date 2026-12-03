@@ -1814,7 +1814,7 @@ PAGES = {
 }
 
 st.sidebar.divider()
-st.sidebar.markdown("## 🌾 Explore the Project")
+st.sidebar.markdown("##  KrishiMetric India")
 menu = st.sidebar.radio("Choose a story", list(PAGES.keys()), key="nav")
 
 # --------------------------------
