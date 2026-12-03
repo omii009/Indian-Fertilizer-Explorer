@@ -14,7 +14,7 @@ st.set_page_config(
     layout="wide",
 )
 
-st.title("📊 KrishiMetric India")
+st.title(" KrishiMetric India")
 st.markdown("#### A Multi-Source Data Analytics System for Fertilizer Intensity, Crop Productivity & Public Health Risk Across Indian States")
 st.markdown("**Created by Om Singh chhari and Mayank Dwivedi**")
 
@@ -498,7 +498,7 @@ def page_yield():
 # PAGE 3: CROP QUALITY & HEALTH
 # ---------------------------------------------------------------------
 def page_quality():
-    st.header("🩺 Food Quality & Health: What Heavy Fertilizer & Pesticide Use Means")
+    st.header(" Food Quality & Health: What Heavy Fertilizer & Pesticide Use Means")
     st.write("How heavy or unbalanced agrochemical use lines up with grain quality, soil health, groundwater, food residues, and cancer incidence.")
 
     t = load_all(file_path)
@@ -601,7 +601,7 @@ def page_quality():
                 height=480
             )
             show_chart(fig_left)
-            st.info("💡 **Extreme Nitrogen Dominance:** Nitrogen constitutes **67.3%** of all fertilizer nutrients used in India, while potassium is only **7.1%**. This severe skew away from the balanced ratio (4:2:1) is the core driver of groundwater nitrate contamination.")
+            st.info("**Extreme Nitrogen Dominance:** Nitrogen constitutes **67.3%** of all fertilizer nutrients used in India, while potassium is only **7.1%**. This severe skew away from the balanced ratio (4:2:1) is the core driver of groundwater nitrate contamination.")
 
         with col2:
             ranked = npk_d.sort_values("Total", ascending=False)
@@ -641,7 +641,7 @@ def page_quality():
                 height=480
             )
             show_chart(fig_right)
-            st.info("💡 **Geographic Concentration:** Just 5 states (**Punjab 16.1%, Haryana 13.2%, UP 9.1%, West Bengal 8.1%, and Bihar 8.1%**) account for **54.7%** of the entire country's fertilizer application intensity.")
+            st.info(" **Geographic Concentration:** Just 5 states (**Punjab 16.1%, Haryana 13.2%, UP 9.1%, West Bengal 8.1%, and Bihar 8.1%**) account for **54.7%** of the entire country's fertilizer application intensity.")
 
     with tab5:
         st.subheader(" ICMR-NCRP Cancer Rates, Confounders & Exposure Evidence")
@@ -813,7 +813,7 @@ def page_quality():
                 "with heptachlor exceeding limits in tap & groundwater and higher DNA damage in exposed farmers (Punjabi Univ. Patiala)."
             )
         with col_train2:
-            st.success("⚖️ **Judge-Proof Expo Conclusion:**")
+            st.success(" **Judge-Proof Expo Conclusion:**")
             st.write(
                 "Punjab & Haryana use **2.2x India's pesticide/ha** and **2.1–2.5x India's Urea/ha**, driving nitrate leaching & residue exposure. "
                 "While state totals cannot prove single-cause causation (confounded by aging in Kerala & tobacco in UP/Bihar), integrated **INM + IPM (PM-PRANAM)** is an urgent preventive imperative."
@@ -1551,7 +1551,7 @@ def ht_regression(d):
 
 
 def page_hypothesis():
-    st.header("🧪 Hypothesis Test: Fertilizer, Pesticide, Nitrate, Yield & Cancer")
+    st.header(" Hypothesis Test: Fertilizer, Pesticide, Nitrate, Yield & Cancer")
     st.write(
         "Runs live Pearson, Spearman & OLS tests immediately on startup using pre-loaded reconciled data for 16 benchmark states "
         "(Urea 2022-23, NPK 2024-25, Foodgrain Yield 2024-25, Computed Pesticide 2022-23, ICMR-NCRP Cancer Rate 2024, "
