@@ -389,7 +389,7 @@ def scatter_with_fit(d, x, y, xlabel, ylabel, title, size=None, hline=None, hlin
 # PAGE 1: AREA & FERTILIZER
 # ---------------------------------------------------------------------
 def page_area():
-    st.header("🌾 Land vs Fertilizer: Who Farms More, Who Uses More?")
+    st.header(" Land vs Fertilizer: Who Farms More, Who Uses More?")
     st.write("How much land each state farms, and how that compares with how much fertilizer it uses in total and per hectare.")
     t = get_tables(["State_Consumption_2022_23", "Fertilizer_Per_Hectare"])
     if t is None:
@@ -439,7 +439,7 @@ def page_area():
 # PAGE 2: FERTILIZER & YIELD
 # ---------------------------------------------------------------------
 def page_yield():
-    st.header("📈 Does More Fertilizer Mean More Grain?")
+    st.header(" Does More Fertilizer Mean More Grain?")
     st.write("How the amount of fertilizer relates to how much grain each hectare produces.")
     t = get_tables(["Fertilizer_Per_Hectare", "Foodgrain_Yield_By_Year", "Correlation_By_State", "State_Consumption_2022_23"])
     if t is None:
@@ -644,7 +644,7 @@ def page_quality():
             st.info("💡 **Geographic Concentration:** Just 5 states (**Punjab 16.1%, Haryana 13.2%, UP 9.1%, West Bengal 8.1%, and Bihar 8.1%**) account for **54.7%** of the entire country's fertilizer application intensity.")
 
     with tab5:
-        st.subheader("🏥 ICMR-NCRP Cancer Rates, Confounders & Exposure Evidence")
+        st.subheader(" ICMR-NCRP Cancer Rates, Confounders & Exposure Evidence")
         st.write(
             "Reconciled data from **ICMR-NCRP (Lok Sabha Q.3579)**, **RGI/UIDAI 2024 Population**, **NFHS-5 Tobacco/Alcohol**, "
             "**DA&FW MPRNL Food Residues**, **CGWB Nitrate**, and **PGIMER Chandigarh**."
@@ -807,7 +807,7 @@ def page_quality():
 
         col_train1, col_train2 = st.columns(2)
         with col_train1:
-            st.error("🚂 **PGIMER Chandigarh / PPCB Survey (183,243 people, 129 villages):**")
+            st.error(" **PGIMER Chandigarh / PPCB Survey (183,243 people, 129 villages):**")
             st.write(
                 "Talwandi Sabo (Malwa intensive cotton/wheat block) recorded **103.2/lakh** cancer prevalence vs **71/lakh** in Chamkaur Sahib, "
                 "with heptachlor exceeding limits in tap & groundwater and higher DNA damage in exposed farmers (Punjabi Univ. Patiala)."
@@ -824,7 +824,7 @@ def page_quality():
 # PAGE 4 (NEW): PESTICIDE, TOXICITY & BIO-IPM
 # ---------------------------------------------------------------------
 def page_pesticide():
-    st.header("🧪 Pesticide Intensity, Toxicity & Bio-IPM Transition")
+    st.header(" Pesticide Intensity, Toxicity & Bio-IPM Transition")
     st.write(
         "Reconciled chemical pesticide consumption (**2014-15 to 2024-25**, Glance 2025 + Parliament + Dataful), "
         "per-hectare intensity (**ICAR-NIAP ADR 2024** vs standardized GCA), **WHO/IARC/CIBRC bans**, and **Bio-Pesticide adoption**."
@@ -1054,7 +1054,7 @@ def state_signals(t):
 
 
 def page_states():
-    st.header("⚔️ State Showdown: Yield, Fertilizer & Warning Signs")
+    st.header("State Showdown: Yield, Fertilizer & Warning Signs")
     st.write("Bar graphs that put each state's yield, fertilizer use and warning signs side by side.")
     t = get_tables(["Fertilizer_Per_Hectare", "Foodgrain_Yield_By_Year", "Groundwater_Nitrate", "NPK_Ratio_Imbalance", "Health_Hotspots", "State_Consumption_2022_23"])
     if t is None:
@@ -1137,7 +1137,7 @@ NPK_LABELS = {
 
 
 def page_heatmap():
-    st.header("🔥 NPK Hotspots: Where Is Fertilizer Use Heaviest?")
+    st.header(" NPK Hotspots: Where Is Fertilizer Use Heaviest?")
     st.write("State-by-state consumption density of Nitrogen (N), Phosphorus (P), and Potassium (K) in **kg per km²**.")
 
     d = load_npk_dataset()
@@ -1239,7 +1239,7 @@ def page_heatmap():
 # PAGE 6: INDIA FERTILIZER & AGROCHEMICAL MAP
 # ---------------------------------------------------------------------
 def page_india_map():
-    st.header("🗺️ India Agrochemical & Exposure Map")
+    st.header(" India Agrochemical & Exposure Map")
     st.write("Geographic distribution of fertilizer density, chemical pesticide intensity, bio-pesticide share, and cancer rates across Indian states.")
 
     d = load_npk_dataset().copy()
@@ -1707,15 +1707,15 @@ def page_hypothesis():
 # ---------------------------------------------------------------------
 # HOME PAGE
 # ---------------------------------------------------------------------
-NAV_HOME = "🏠 Home"
-NAV_PESTICIDE = "🧪 Pesticide, Toxicity & Bio-IPM"
-NAV_MAP = "🗺️ India Agrochemical Map"
-NAV_HEATMAP = "🔥 NPK Hotspot Heatmap"
-NAV_QUALITY = "🩺 Food Quality, Cancer & MRL"
-NAV_STATES = "⚔️ State Showdown"
-NAV_AREA = "🌾 Land vs Fertilizer"
-NAV_YIELD = "📈 Does Fertilizer Boost Yield?"
-NAV_HYPO = "📊 Hypothesis Test"
+NAV_HOME = " Home"
+NAV_PESTICIDE = " Pesticide, Toxicity & Bio-IPM"
+NAV_MAP = "India Agrochemical Map"
+NAV_HEATMAP = " NPK Hotspot Heatmap"
+NAV_QUALITY = " Food Quality, Cancer & MRL"
+NAV_STATES = " State Showdown"
+NAV_AREA = " Land vs Fertilizer"
+NAV_YIELD = " Does Fertilizer Boost Yield?"
+NAV_HYPO = " Hypothesis Test"
 
 SOURCES = [
     ("Chemical & Bio Pesticides by state (2014–19, incl. revised TN 1,901 & Raj 2,290 MT)",
